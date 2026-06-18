@@ -1,0 +1,6 @@
+{
+  "name": "AeroX VPN",
+  "description": "A high-performance, beautiful Jetpack Compose Xray-Core VPN client featuring advanced SNI spoofing and custom configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
